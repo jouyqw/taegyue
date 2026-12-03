@@ -1,6 +1,5 @@
 {
   "slug": "iksan-rehabilitation-cost-breakdown",
-  "publishAt": "2026-12-03",
   "date": "2026-12-03",
   "title": "익산개인회생 개인회생비용은 어디에 드나｜익산개인회생변호사",
   "description": "개인회생비용은 법원에 내는 예납금과 대리인 보수로 나뉩니다. 익산개인회생 상담에서 가장 많이 받는 질문대로, 송달료가 채권자 수에 따라 달라지는 이유와 분납 가능한 항목, 싸게 접수했다가 되레 더 드는 경우를 전주지방법원 군산지원 기준으로 정리했습니다.",
@@ -21,7 +20,13 @@
     }
   ],
   "related": [
-    { "href": "/blog/iksan-rehabilitation-business-start-during", "label": "익산개인회생 중 창업해도 되나" },
-    { "href": "/blog/jeonju-rehabilitation-lawyer-vs-judicial-scrivener", "label": "개인회생을 법무사와 변호사에게 맡길 때의 차이" }
+    {
+      "href": "/blog/iksan-rehabilitation-business-start-during",
+      "label": "익산개인회생 중 창업해도 되나"
+    },
+    {
+      "href": "/blog/jeonju-rehabilitation-lawyer-vs-judicial-scrivener",
+      "label": "개인회생을 법무사와 변호사에게 맡길 때의 차이"
+    }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "slug": "gunsan-rehabilitation-credit-recovery-timing",
-  "publishAt": "2026-12-04",
   "date": "2026-12-04",
   "title": "군산개인회생 신용회복은 언제부터 되나｜군산개인회생변호사",
   "description": "신용회복은 인가 시점이 아니라 기록이 지워지는 시점부터 체감됩니다. 군산개인회생 상담에서 가장 많이 받는 질문대로, 변제 중 되는 거래와 막히는 거래, 공공정보가 해제되는 시점, 면책 뒤에도 대출이 안 되는 이유를 전주지방법원 군산지원 기준으로 정리했습니다.",
@@ -21,7 +20,13 @@
     }
   ],
   "related": [
-    { "href": "/blog/gunsan-rehabilitation-joint-business-debt", "label": "군산개인회생 동업으로 생긴 빚은 어떻게 되나" },
-    { "href": "/blog/daejeon-rehabilitation-discharge-after", "label": "면책 뒤에 남는 것은 무엇인가" }
+    {
+      "href": "/blog/gunsan-rehabilitation-joint-business-debt",
+      "label": "군산개인회생 동업으로 생긴 빚은 어떻게 되나"
+    },
+    {
+      "href": "/blog/daejeon-rehabilitation-discharge-after",
+      "label": "면책 뒤에 남는 것은 무엇인가"
+    }
   ]
 }
