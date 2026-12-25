@@ -363,6 +363,12 @@ log(`─── 큐 점검 (KST ${TODAY}) ─── 큐 ${qn}편 · 발행(초안
   const done = new Set([...jsonSlugs(DRAFTS), ...queueItems().map((f) => f.replace(/\.json$/, ''))]);
   const left = (bank.topics || []).filter((t) => !done.has(t.slug)).length;
   log(`배정표 남은 주제 ${left}편`);
+  const BANK_LEFT = left;
+  // 2026-12-25 중앙 감시(publish-watch)가 읽는 숫자. 20개 밑이면 알린다.
+  try {
+    fs.writeFileSync(path.join(ROOT, '.bank-left'),
+      JSON.stringify({ left: BANK_LEFT, at: new Date().toISOString() }) + '\n');
+  } catch { }
   if (left < 12) {       // 평일 2편 기준 6영업일
     log(`!! 배정표가 ${left}편뿐입니다 — content/topic-bank.json 에 주제를 더 넣어야 합니다`);
     try {
